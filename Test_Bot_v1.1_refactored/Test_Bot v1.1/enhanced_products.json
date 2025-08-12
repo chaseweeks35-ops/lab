@@ -1,0 +1,300 @@
+{
+  "products": [
+    {
+      "name": "Pokemon Scarlet & Violet 151 Ultra Premium Collection",
+      "type": "ULTRA_PREMIUM",
+      "set_name": "Scarlet & Violet 151",
+      "priority": 10,
+      "msrp": 119.99,
+      "max_price": 150.00,
+      "alert_everyone": true,
+      "keywords": [
+        "151 upc", "ultra premium collection", "charizard ex", "mew ex", "mewtwo ex"
+      ],
+      "urls": {
+        "pokemoncenter": "https://www.pokemoncenter.com/product/290-85106/pokemon-tcg-scarlet-violet-151-ultra-premium-collection",
+        "walmart": "https://www.walmart.com/ip/Pokemon-TCG-Scarlet-Violet-151-Ultra-Premium-Collection/5291876543",
+        "target": "https://www.target.com/p/pokemon-tcg-scarlet-violet-151-ultra-premium-collection/-/A-90123456",
+        "bestbuy": "https://www.bestbuy.com/site/pokemon-scarlet-violet-151-ultra-premium-collection/6571234.p",
+        "gamestop": "https://www.gamestop.com/collectibles/trading-cards/products/pokemon-tcg-scarlet-violet-151-ultra-premium-collection/397654.html"
+      },
+      "api_ids": {
+        "walmart": "5291876543",
+        "target": "90123456",
+        "bestbuy": "6571234",
+        "target_store_id": "1928"
+      },
+      "monitor_settings": {
+        "check_interval": 120,
+        "notify_on_preorder": true,
+        "notify_on_backorder": false,
+        "auto_checkout": false
+      }
+    },
+    {
+      "name": "Pokemon Crown Zenith Special Collection - Pikachu VMAX",
+      "type": "SPECIAL_COLLECTION",
+      "set_name": "Crown Zenith",
+      "priority": 9,
+      "msrp": 39.99,
+      "max_price": 55.00,
+      "alert_everyone": true,
+      "keywords": [
+        "pikachu vmax", "crown zenith", "special collection", "golden"
+      ],
+      "urls": {
+        "pokemoncenter": "https://www.pokemoncenter.com/product/290-85091/pokemon-tcg-crown-zenith-special-collection-pikachu-vmax",
+        "walmart": "https://www.walmart.com/ip/Pokemon-Crown-Zenith-Pikachu-VMAX/3847295612",
+        "target": "https://www.target.com/p/pokemon-crown-zenith-pikachu-vmax/-/A-89765432",
+        "gamestop": "https://www.gamestop.com/collectibles/trading-cards/products/pokemon-crown-zenith-pikachu-vmax/385432.html"
+      },
+      "api_ids": {
+        "walmart": "3847295612",
+        "target": "89765432",
+        "target_store_id": "1928"
+      }
+    },
+    {
+      "name": "Pokemon Paldea Evolved Booster Box",
+      "type": "BOOSTER_BOX",
+      "set_name": "Paldea Evolved",
+      "priority": 7,
+      "msrp": 143.64,
+      "max_price": 160.00,
+      "alert_everyone": false,
+      "keywords": [
+        "paldea evolved", "booster box", "36 packs", "scarlet violet"
+      ],
+      "urls": {
+        "walmart": "https://www.walmart.com/ip/Pokemon-Paldea-Evolved-Booster-Box/4521987654",
+        "bestbuy": "https://www.bestbuy.com/site/pokemon-paldea-evolved-booster-box/6561987.p",
+        "target": "https://www.target.com/p/pokemon-paldea-evolved-booster-box/-/A-88912345",
+        "pokemoncenter": "https://www.pokemoncenter.com/product/290-85095/pokemon-tcg-paldea-evolved-booster-box"
+      },
+      "api_ids": {
+        "walmart": "4521987654",
+        "bestbuy": "6561987",
+        "target": "88912345",
+        "target_store_id": "1928"
+      }
+    },
+    {
+      "name": "Pokemon Temporal Forces Elite Trainer Box",
+      "type": "ETB",
+      "set_name": "Temporal Forces",
+      "priority": 6,
+      "msrp": 59.99,
+      "max_price": 70.00,
+      "alert_everyone": false,
+      "keywords": [
+        "temporal forces", "elite trainer box", "etb", "iron leaves", "walking wake"
+      ],
+      "urls": {
+        "walmart": "https://www.walmart.com/ip/Pokemon-Temporal-Forces-ETB/5432187654",
+        "bestbuy": "https://www.bestbuy.com/site/pokemon-temporal-forces-elite-trainer-box/6565432.p",
+        "target": "https://www.target.com/p/pokemon-temporal-forces-elite-trainer-box/-/A-89987654",
+        "gamestop": "https://www.gamestop.com/collectibles/trading-cards/products/pokemon-temporal-forces-etb/391234.html"
+      },
+      "api_ids": {
+        "bestbuy": "6565432",
+        "walmart": "5432187654",
+        "target": "89987654",
+        "target_store_id": "1928"
+      }
+    },
+    {
+      "name": "Pokemon Special Delivery Charizard Promo",
+      "type": "PROMO",
+      "set_name": "Special Delivery",
+      "priority": 10,
+      "msrp": 0,
+      "max_price": 20.00,
+      "alert_everyone": true,
+      "keywords": [
+        "special delivery", "charizard", "promo", "sdcc", "exclusive"
+      ],
+      "urls": {
+        "pokemoncenter": "https://www.pokemoncenter.com/special-delivery-charizard"
+      },
+      "monitor_settings": {
+        "check_interval": 60,
+        "notify_on_preorder": true,
+        "notify_on_backorder": true,
+        "requires_code": true
+      }
+    },
+    {
+      "name": "Pokemon Obsidian Flames Booster Bundle",
+      "type": "BOOSTER_BUNDLE",
+      "set_name": "Obsidian Flames",
+      "priority": 5,
+      "msrp": 24.99,
+      "max_price": 30.00,
+      "alert_everyone": false,
+      "keywords": [
+        "obsidian flames", "booster bundle", "6 packs", "charizard ex"
+      ],
+      "urls": {
+        "walmart": "https://www.walmart.com/ip/Pokemon-Obsidian-Flames-Bundle/3698521470",
+        "target": "https://www.target.com/p/pokemon-obsidian-flames-bundle/-/A-87654321",
+        "gamestop": "https://www.gamestop.com/collectibles/trading-cards/products/pokemon-obsidian-flames-bundle/378901.html"
+      },
+      "api_ids": {
+        "walmart": "3698521470",
+        "target": "87654321",
+        "target_store_id": "1928"
+      }
+    },
+    {
+      "name": "Pokemon Paradox Rift Three Pack Blister",
+      "type": "BLISTER",
+      "set_name": "Paradox Rift",
+      "priority": 4,
+      "msrp": 12.99,
+      "max_price": 15.00,
+      "alert_everyone": false,
+      "keywords": [
+        "paradox rift", "3 pack", "blister", "roaring moon", "iron valiant"
+      ],
+      "urls": {
+        "walmart": "https://www.walmart.com/ip/Pokemon-Paradox-Rift-3-Pack/2587413690",
+        "target": "https://www.target.com/p/pokemon-paradox-rift-3-pack/-/A-86543210"
+      },
+      "api_ids": {
+        "walmart": "2587413690",
+        "target": "86543210",
+        "target_store_id": "1928"
+      }
+    },
+    {
+      "name": "Pokemon TCG Classic Box",
+      "type": "SPECIAL_SET",
+      "set_name": "TCG Classic",
+      "priority": 8,
+      "msrp": 49.99,
+      "max_price": 65.00,
+      "alert_everyone": true,
+      "keywords": [
+        "tcg classic", "classic box", "venusaur", "charizard", "blastoise", "base set"
+      ],
+      "urls": {
+        "pokemoncenter": "https://www.pokemoncenter.com/product/290-85088/pokemon-tcg-classic-box",
+        "walmart": "https://www.walmart.com/ip/Pokemon-TCG-Classic-Box/1478523690",
+        "bestbuy": "https://www.bestbuy.com/site/pokemon-tcg-classic-box/6558741.p",
+        "target": "https://www.target.com/p/pokemon-tcg-classic-box/-/A-85432109"
+      },
+      "api_ids": {
+        "walmart": "1478523690",
+        "bestbuy": "6558741",
+        "target": "85432109",
+        "target_store_id": "1928"
+      }
+    }
+  ],
+  "twitter_accounts": [
+    {
+      "username": "PokemonTCGDrops",
+      "priority": "high",
+      "keywords": ["restock", "available", "live"],
+      "notify_all": false
+    },
+    {
+      "username": "PokemonCenter",
+      "priority": "high",
+      "keywords": ["available", "new", "exclusive"],
+      "notify_all": true
+    },
+    {
+      "username": "PokeStockAlerts",
+      "priority": "medium",
+      "keywords": ["in stock", "restock", "available"],
+      "notify_all": false
+    },
+    {
+      "username": "wario64",
+      "priority": "medium",
+      "keywords": ["pokemon", "tcg", "cards"],
+      "notify_all": false
+    },
+    {
+      "username": "Lunchables__",
+      "priority": "high",
+      "keywords": ["pokemon", "deal", "clearance"],
+      "notify_all": false
+    }
+  ],
+  "monitor_settings": {
+    "global": {
+      "check_interval_minutes": 5,
+      "twitter_check_interval_minutes": 2,
+      "security_check_interval_minutes": 5,
+      "max_retries": 3,
+      "retry_delay_seconds": 30,
+      "notification_cooldown_hours": 1,
+      "enable_apis": true,
+      "enable_scraping": true,
+      "enable_twitter": true,
+      "enable_security_monitoring": true
+    },
+    "stores": {
+      "pokemoncenter": {
+        "enabled": true,
+        "priority": "high",
+        "check_interval_minutes": 3,
+        "use_api": false,
+        "monitor_queue": true,
+        "monitor_member_exclusive": true
+      },
+      "walmart": {
+        "enabled": true,
+        "priority": "medium",
+        "check_interval_minutes": 5,
+        "use_api": true,
+        "max_price_multiplier": 1.5
+      },
+      "target": {
+        "enabled": true,
+        "priority": "medium",
+        "check_interval_minutes": 5,
+        "use_api": true,
+        "check_local_stores": true,
+        "store_ids": ["1928", "1929", "1930"]
+      },
+      "bestbuy": {
+        "enabled": true,
+        "priority": "medium",
+        "check_interval_minutes": 5,
+        "use_api": true,
+        "check_store_pickup": true
+      },
+      "gamestop": {
+        "enabled": true,
+        "priority": "low",
+        "check_interval_minutes": 10,
+        "use_api": false,
+        "check_powerup_rewards": true
+      }
+    }
+  },
+  "notification_settings": {
+    "discord": {
+      "main_channel_id": "123456789012345678",
+      "admin_channel_id": "987654321098765432",
+      "high_priority_role": "@everyone",
+      "medium_priority_role": "@here",
+      "embed_color_in_stock": "#00FF00",
+      "embed_color_preorder": "#FFA500",
+      "embed_color_deal": "#FFD700",
+      "include_thumbnail": true,
+      "include_price_history": true
+    },
+    "filters": {
+      "min_discount_percentage": 10,
+      "max_price_multiplier": 2.0,
+      "blacklisted_sellers": [],
+      "whitelisted_sellers": [],
+      "require_free_shipping": false,
+      "require_msrp_or_below": true
+    }
+  }
+}

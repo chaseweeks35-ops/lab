@@ -1,0 +1,91 @@
+# pokemon-bot.service
+# Systemd service file for Pokemon Restock Bot
+# Copy to /etc/systemd/system/pokemon-bot.service
+
+[Unit]
+Description=Pokemon Restock Monitor Bot
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pokemon
+Group=pokemon
+WorkingDirectory=/opt/pokemon-bot
+Environment="PATH=/opt/pokemon-bot/venv/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart=/opt/pokemon-bot/venv/bin/python /opt/pokemon-bot/main.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/opt/pokemon-bot/logs/systemd.log
+StandardError=append:/opt/pokemon-bot/logs/systemd-error.log
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/pokemon-bot/logs /opt/pokemon-bot/data
+
+# Resource limits
+MemoryLimit=512M
+CPUQuota=50%
+
+[Install]
+WantedBy=multi-user.target
+
+---
+
+# install-service.sh
+#!/bin/bash
+# Script to install Pokemon Bot as a systemd service
+
+echo "Installing Pokemon Bot as systemd service..."
+
+# Check if running as root
+if [ "$EUID" -ne 0 ]; then 
+    echo "Please run as root (use sudo)"
+    exit 1
+fi
+
+# Create user for the bot
+if ! id "pokemon" &>/dev/null; then
+    echo "Creating pokemon user..."
+    useradd -r -s /bin/false -d /opt/pokemon-bot pokemon
+fi
+
+# Create directories
+echo "Creating directories..."
+mkdir -p /opt/pokemon-bot
+mkdir -p /opt/pokemon-bot/logs
+mkdir -p /opt/pokemon-bot/data
+
+# Copy files
+echo "Copying files..."
+cp -r * /opt/pokemon-bot/
+chown -R pokemon:pokemon /opt/pokemon-bot
+
+# Setup virtual environment
+echo "Setting up Python environment..."
+cd /opt/pokemon-bot
+sudo -u pokemon python3 -m venv venv
+sudo -u pokemon /opt/pokemon-bot/venv/bin/pip install -r requirements.txt
+
+# Copy service file
+echo "Installing systemd service..."
+cp pokemon-bot.service /etc/systemd/system/
+systemctl daemon-reload
+
+# Enable and start service
+echo "Enabling service..."
+systemctl enable pokemon-bot.service
+
+echo ""
+echo "✅ Service installed successfully!"
+echo ""
+echo "Commands:"
+echo "  Start:   sudo systemctl start pokemon-bot"
+echo "  Stop:    sudo systemctl stop pokemon-bot"
+echo "  Status:  sudo systemctl status pokemon-bot"
+echo "  Logs:    sudo journalctl -u pokemon-bot -f"
+echo ""
+echo "Remember to configure /opt/pokemon-bot/.env before starting!"
